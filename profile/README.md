@@ -35,7 +35,7 @@ Senpi is built by Senpi AI Inc. (Austin, TX). It is not the SenPi learning app.
 
 ## HyperSim
 
-HyperSim is a simulated Hyperliquid exchange built for AI agents: next-gen paper trading. A simulation runs your strategy's own code on the same Senpi runtime that trades live. Only the exchange is simulated.
+HyperSim is a simulated Hyperliquid exchange built for AI agents. It's more than paper trading. A simulation runs your strategy's own code on the same Senpi runtime that trades live. Only the exchange is simulated.
 
 - **The live market.** Orders fill against Hyperliquid's live order book, with base-tier fees and hourly funding, and no added slippage. Forward only: never a backtest.
 - **Code places the trades.** In a simulation, as in a live strategy, the strategy's code places the trades, not an AI model.
@@ -79,7 +79,7 @@ Both add Senpi to your AI app and sign in with your Senpi account. There is no A
 ## Common questions
 
 **What is HyperSim?**
-Next-gen paper trading. Your strategies trade virtual money on Hyperliquid's live markets, 24/7, with real prices, the real order book and real costs. Not a backtest. More: [What HyperSim is](https://senpi.ai/resources/learn/ai-trading-simulations-on-hyperliquid).
+A simulated Hyperliquid exchange built for AI agents. It's more than paper trading. Your strategies trade virtual money on Hyperliquid's live markets, 24/7, with real prices, the real order book and real costs. Not a backtest. More: [What HyperSim is](https://senpi.ai/resources/learn/ai-trading-simulations-on-hyperliquid).
 
 **How close is a simulation to live trading?**
 A simulation is a test, and live results can differ. It runs the strategy's real code against live market data with virtual money, so you see how it behaves in real conditions before you put funds behind it. Fills, fees and funding: [How simulated orders fill](https://senpi.ai/resources/learn/how-simulated-orders-fill-on-senpi).
